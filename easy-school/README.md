@@ -62,11 +62,7 @@ docker-compose up
 The server should be responding at 127.0.0.1:8000
 
 
-## Contributing
 
-Just follow the steps above to setup your environment.
-Read the [Contribution Guide](CONTRIBUTION.md)
-If you have any more questions you can join the gitter room [![Gitter](https://badges.gitter.im/ZeroCoolHacker/community.svg)](https://gitter.im/ZeroCoolHacker/community?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 ## To do
 
 - [x] Manage Students Record in admin
@@ -80,11 +76,4 @@ If you have any more questions you can join the gitter room [![Gitter](https://b
 - [x] Export Data in csv format from admin
 - [ ] Add graph comparing teacher salaries given vs student's fee collected
 
-
-## Licensing
-This Project is Licensed under [GLWTPL](LICENSE)
-
-## Contributors ✨
-
-Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/docs/en/emoji-key)):
 
